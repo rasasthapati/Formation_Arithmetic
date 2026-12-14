@@ -1,7 +1,26 @@
 # Formation_Arithmetic
 A formalization of Formation Arithmetic in Lean 4, including mathematical definitions, theorems, proofs, and supporting research materials.
 
-Formation Arithmetic on Unordered Binary Trees
+
+# Formation Arithmetic on Unordered Binary Trees
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25204139.svg)](https://doi.org/10.5281/zenodo.25204139)
+
+## Research Publication
+
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25204139
+
+## Formal Verification and Reproducibility
+
+- Lean version: 4.19.0
+- 26 Lean modules
+- 448 named Lean results
+- 42,939 computational pair/split checks
+- 37,440 nonsibling cycle checks
+- No Mathlib dependency
+
+The accompanying ZIP archive contains the formalization and computational reproduction materials.
+
 Reproduction guide
 
 Use Python 3.10 or later with its standard library. Run from this directory.
